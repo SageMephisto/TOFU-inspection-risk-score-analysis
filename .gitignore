@@ -1,0 +1,18 @@
+## Data
+# Full raw dataset is ~99MB — too close to GitHub's 100MB hard limit and not
+# good practice to commit. A 500-row sample is kept instead (data/inspections_dataset_sample.csv)
+# for anyone browsing the repo to see the data's structure.
+data/inspections_dataset.csv
+
+## Jupyter
+.ipynb_checkpoints/
+
+## Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+## OS
+.DS_Store
+Thumbs.db
