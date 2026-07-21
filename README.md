@@ -39,4 +39,4 @@ TOFU inspects food establishments to verify safe food-handling practices, but ha
 
 ## Notes
 
-This project was built as a hands-on learning exercise (first real Python/pandas project), with a focus on evidence-based data cleaning and honestly evaluating a given methodology rather than assuming it's correct.
+This project was built as a hands-on learning exercise, with a focus on evidence-based data cleaning and honestly evaluating a given methodology rather than assuming it's correct.
